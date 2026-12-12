@@ -1,0 +1,3 @@
+import { Bell, Search } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
+export default function Navbar({ title }) { const { user } = useAuth(); const name = user?.fullName ?? user?.name ?? user?.email ?? 'Campus user'; return <header className="topbar"><div className="topbar-title"><span className="breadcrumb">CEMS <i>/</i></span><strong>{title}</strong></div><div className="topbar-actions"><label className="search-field"><Search size={16} /><input placeholder="Search" aria-label="Search" /></label><button className="icon-action" aria-label="Notifications"><Bell size={18} /><i /></button><span className="top-avatar">{name.slice(0, 1).toUpperCase()}</span><span className="top-user">{name.split(' ')[0]}</span></div></header>; }

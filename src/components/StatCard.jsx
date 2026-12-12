@@ -1,0 +1,2 @@
+import { ArrowUpRight } from 'lucide-react';
+export default function StatCard({ label, value, helper, icon: Icon, accent = 'violet' }) { return <article className="stat-card"><div className={`stat-icon ${accent}`}>{Icon && <Icon size={19} />}</div><span className="stat-label">{label}</span><strong className="stat-value">{value ?? '—'}</strong><span className="stat-helper">{helper ?? 'From connected backend'} <ArrowUpRight size={13} /></span></article>; }
